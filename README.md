@@ -1,17 +1,24 @@
 # blocc
 
-A new Flutter project.
+Flutter practice project for learning state management with Cubit (flutter_bloc).
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Three independent counters (A, B, C)
+- Increment and decrement using only two functions
+- State management with Cubit and BlocBuilder
 
-A few resources to get you started if this is your first Flutter project:
+## Tech
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- flutter_bloc
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to run
+
+1. Install Flutter
+2. Clone the project
+3. Run these commands:
+
+flutter pub get
+flutter run
